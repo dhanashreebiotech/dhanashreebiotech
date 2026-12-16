@@ -1,15 +1,12 @@
-# Dhanashree N | Biotechnology • Bioinformatics • Healthcare AI
-
-<!-- PROFILE BANNER -->
-<p align="center">
-  <img src="asserts/Biotechnology Portfolio Banner.png" width="100%" alt="Dhanashree Biotechnology and Healthcare AI Banner"/>
-</p>
-
 <h1 align="center">Hi, I'm Dhanashree N 👋</h1>
 
 <h3 align="center">
   Biotechnology Undergraduate | Bioinformatics Enthusiast | Healthcare AI Researcher
 </h3>
+<!-- PROFILE BANNER -->
+<p align="center">
+  <img src="asserts/Biotechnology Portfolio Banner.png" width="100%" alt="Dhanashree Biotechnology and Healthcare AI Banner"/>
+</p>
 
 <p align="center">
   <a href="https://linkedin.com/in/dhanashree-n-714b10301">
