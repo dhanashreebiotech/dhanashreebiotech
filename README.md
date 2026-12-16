@@ -47,7 +47,7 @@ I enjoy exploring how scientific knowledge, biological data, and emerging techno
 
 <p align="center">
   <img src="asserts/mS8iacgQmiyDdiqRdl16tB68K_fWwK-HriEqDviaRK2zkFKOj_5IuCRZfP0kVQjQTT6PeTT2G-yvQH4uwuCNV331JDW7FXF957vmlK0ORERfkJvox-e14Ox1x95dfAP2w72Q82TMgmIkghY0GyAbx10sgTcvCAWr2cp44EWy5il6V9VpOZ3DY-GUt521rcrQ.jpg" width="45%" alt="Molecular Biology"/>
-  <img src="assets/bioinformatics.png" width="45%" alt="Bioinformatics"/>
+  <img src="-a5hWsXtHSbas4-G6Jbr9cunW5aVzUEEfMi-P7ChsT1B5lBKbqKsWf76cFvudaWSaKH8BaLWefz01WYaIzVDHwpS55ASF8LtL6tOY55DdMCJhLVsf5PgKB8ntTIK2Nv35y8sIZdwLR2TFVRgacAXlo3AhG3upqMMPfVgTd4bF6FggqJgmVu-4qje_UzviIID.jpg" width="45%" alt="Bioinformatics"/>
 </p>
 
 <p align="center">
