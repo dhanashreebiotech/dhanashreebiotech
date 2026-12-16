@@ -43,11 +43,39 @@ I enjoy exploring scientific problems, analysing biological data, and developing
 ## 🔬 Research Interests & Fields of Interest
 
 My interests span four interconnected domains of biotechnology and emerging computational technologies.
+
 ## 🔬 Research Interests & Fields of Interest
 
-\<table>   \<tr>     \<td width="50%" align="center">       \<img src="asserts/mS8iacgQmiyDdiqRdl16tB68K_fWwK-HriEqDviaRK2zkFKOj_5IuCRZfP0kVQjQTT6PeTT2G-yvQH4uwuCNV331JDW7FXF957vmlK0ORERfkJvox-e14Ox1x95dfAP2w72Q82TMgmIkghY0GyAbx10sgTcvCAWr2cp44EWy5il6V9VpOZ3DY-GUt521rcrQ.jpg" width="100%" height="220" alt="Molecular Biology"/>       \<h3>Molecular & Cellular Biotechnology\</h3>       \<p>Molecular Biology · Microbiology · Cell Biology · Biochemical Research\</p>     \</td>     \<td width="50%" align="center">       \<img src="-a5hWsXtHSbas4-G6Jbr9cunW5aVzUEEfMi-P7ChsT1B5lBKbqKsWf76cFvudaWSaKH8BaLWefz01WYaIzVDHwpS55ASF8LtL6tOY55DdMCJhLVsf5PgKB8ntTIK2Nv35y8sIZdwLR2TFVRgacAXlo3AhG3upqMMPfVgTd4bF6FggqJgmVu-4qje_UzviIID.jpg" width="100%" height="220" alt="Bioinformatics"/>       \<h3>Bioinformatics & Computational Biology\</h3>       \<p>Sequence Analysis · Protein Modelling · Computational Genomics · Biological Data Analysis\</p>     \</td>   \</tr>   \<tr>     \<td width="50%" align="center">       \<img src="6n9_HYPpvHTneRKINbHA6VHTljFTsy42lSDDhcbWt2Rlh-L35aftgyQp3VDCISRS7mKsubYFe_h-Zux0uB-71D02xEr11j-n3iK9Qjd2qXLdtqUqSg4IWBmmsNQ7d1dxk66Aqhj4BTkI4k_GaMZ5Gsb7RCOfTBARUSBhowfCei__JAi9jyROakpFNzt94Loq.jpg" width="100%" height="220" alt="Clinical Research"/>       \<h3>Clinical Research & Biomarker Validation\</h3>       \<p>Clinical Diagnostics · Biomarker Validation · Bioanalytical Assays · Translational Research\</p>     \</td>     \<td width="50%" align="center">       \<img src="asserts/rR5cUBL_JNbTo8Sp8ScPriERqPbS6QJyA2cFjnF5bc4HIHYb0YXsGVqf66UODa0UPmV1y-YToRWckt_P6Bh5RJhHapQUrXqtXfT343ySqaagpBQX3EmRAqMFqS_xrFL6BtNVs1Gx3o_86vDCeo6muNNkvV5wyblY9fL4XzHjKgw\.jpg" width="100%" height="220" alt="Healthcare AI"/>       \<h3>Healthcare AI & Intelligent Systems\</h3>       \<p>Artificial Intelligence · Machine Learning · Research Automation · AI-driven Healthcare\</p>     \</td>   \</tr> \</table>
+<p align="center">
+  <b>Exploring four interconnected domains of biotechnology and emerging technologies.</b>
+</p>
 
-
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="asserts/mS8iacgQmiyDdiqRdl16tB68K_fWwK-HriEqDviaRK2zkFKOj_5IuCRZfP0kVQjQTT6PeTT2G-yvQH4uwuCNV331JDW7FXF957vmlK0ORERfkJvox-e14Ox1x95dfAP2w72Q82TMgmIkghY0GyAbx10sgTcvCAWr2cp44EWy5il6V9VpOZ3DY-GUt521rcrQ.jpg" width="100%" alt="Molecular Biology"/>
+      <h3>Molecular & Cellular Biotechnology</h3>
+      <p>Molecular Biology · Microbiology · Cell Biology · Biochemical Research</p>
+    </td>
+    <td width="50%" align="center">
+      <img src="-a5hWsXtHSbas4-G6Jbr9cunW5aVzUEEfMi-P7ChsT1B5lBKbqKsWf76cFvudaWSaKH8BaLWefz01WYaIzVDHwpS55ASF8LtL6tOY55DdMCJhLVsf5PgKB8ntTIK2Nv35y8sIZdwLR2TFVRgacAXlo3AhG3upqMMPfVgTd4bF6FggqJgmVu-4qje_UzviIID.jpg" width="100%" alt="Bioinformatics"/>
+      <h3>Bioinformatics & Computational Biology</h3>
+      <p>Sequence Analysis · Protein Modelling · Computational Genomics · Biological Data Analysis</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="6n9_HYPpvHTneRKINbHA6VHTljFTsy42lSDDhcbWt2Rlh-L35aftgyQp3VDCISRS7mKsubYFe_h-Zux0uB-71D02xEr11j-n3iK9Qjd2qXLdtqUqSg4IWBmmsNQ7d1dxk66Aqhj4BTkI4k_GaMZ5Gsb7RCOfTBARUSBhowfCei__JAi9jyROakpFNzt94Loq.jpg" width="100%" alt="Clinical Research"/>
+      <h3>Clinical Research & Biomarker Validation</h3>
+      <p>Clinical Diagnostics · Biomarker Validation · Bioanalytical Assays · Translational Research</p>
+    </td>
+    <td width="50%" align="center">
+      <img src="asserts/rR5cUBL_JNbTo8Sp8ScPriERqPbS6QJyA2cFjnF5bc4HIHYb0YXsGVqf66UODa0UPmV1y-YToRWckt_P6Bh5RJhHapQUrXqtXfT343ySqaagpBQX3EmRAqMFqS_xrFL6BtNVs1Gx3o_86vDCeo6muNNkvV5wyblY9fL4XzHjKgw.jpg" width="100%" alt="Healthcare AI"/>
+      <h3>Healthcare AI & Intelligent Systems</h3>
+      <p>Artificial Intelligence · Machine Learning · Research Automation · AI-driven Healthcare</p>
+    </td>
+  </tr>
+</table>
 ### Additional Areas of Interest
 
 | Domain | Research Focus |
