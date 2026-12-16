@@ -52,7 +52,7 @@ I enjoy exploring how scientific knowledge, biological data, and emerging techno
 
 <p align="center">
   <img src="6n9_HYPpvHTneRKINbHA6VHTljFTsy42lSDDhcbWt2Rlh-L35aftgyQp3VDCISRS7mKsubYFe_h-Zux0uB-71D02xEr11j-n3iK9Qjd2qXLdtqUqSg4IWBmmsNQ7d1dxk66Aqhj4BTkI4k_GaMZ5Gsb7RCOfTBARUSBhowfCei__JAi9jyROakpFNzt94Loq.jpg" width="45%" alt="Clinical Research"/>
-  <img src="assets/healthcare-ai.png" width="45%" alt="Healthcare AI"/>
+  <img src="asserts/rR5cUBL_JNbTo8Sp8ScPriERqPbS6QJyA2cFjnF5bc4HIHYb0YXsGVqf66UODa0UPmV1y-YToRWckt_P6Bh5RJhHapQUrXqtXfT343ySqaagpBQX3EmRAqMFqS_xrFL6BtNVs1Gx3o_86vDCeo6muNNkvV5wyblY9fL4XzHjKgw.jpg" width="45%" alt="Healthcare AI"/>
 </p>
 
 | Domain | Focus Areas |
@@ -79,7 +79,7 @@ I enjoy exploring how scientific knowledge, biological data, and emerging techno
   <img src="https://img.shields.io/badge/NCBI-BLAST-336699?style=flat-square"/>
   <img src="https://img.shields.io/badge/SWISS--MODEL-Protein%20Modeling-2E8B57?style=flat-square"/>
   <img src="https://img.shields.io/badge/AutoDock%20Vina-Molecular%20Docking-4682B4?style=flat-square"/>
-  <img src="-a5hWsXtHSbas4-G6Jbr9cunW5aVzUEEfMi-P7ChsT1B5lBKbqKsWf76cFvudaWSaKH8BaLWefz01WYaIzVDHwpS55ASF8LtL6tOY55DdMCJhLVsf5PgKB8ntTIK2Nv35y8sIZdwLR2TFVRgacAXlo3AhG3upqMMPfVgTd4bF6FggqJgmVu-4qje_UzviIID.jpg"/>
+  <img src="https://img.shields.io/badge/GATE_2026-Qualified-065F46?style=for-the-badge"/>
 </p>
 
 ### Laboratory & Research Skills
