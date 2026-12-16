@@ -2,7 +2,7 @@
 
 <!-- PROFILE BANNER -->
 <p align="center">
-  <img src="cqDE6RBMdy8_Ed0MlBTwgUPm4WgJ1hwhHtvDEYBIHUlLJ8x4mjnW56D96lpmckPBVSaWTQ6MJqDEaAUEwI4B7XOcpaGADIwHvpGwZ7wrEpMuFxNmqxS11fS6EtuRsMMkFyfbGdf-Aru96kG4OoetTET5kZgsy--hI9dKnL5tySLw-zpucvnQegNTKKUwnhKn.jpg" width="100%" alt="Dhanashree Biotechnology and Healthcare AI Banner"/>
+  <img src="asserts/Biotechnology Portfolio Banner.png" width="100%" alt="Dhanashree Biotechnology and Healthcare AI Banner"/>
 </p>
 
 <h1 align="center">Hi, I'm Dhanashree N 👋</h1>
