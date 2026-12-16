@@ -51,7 +51,7 @@ I enjoy exploring how scientific knowledge, biological data, and emerging techno
 </p>
 
 <p align="center">
-  <img src="assets/clinical-research.png" width="45%" alt="Clinical Research"/>
+  <img src="6n9_HYPpvHTneRKINbHA6VHTljFTsy42lSDDhcbWt2Rlh-L35aftgyQp3VDCISRS7mKsubYFe_h-Zux0uB-71D02xEr11j-n3iK9Qjd2qXLdtqUqSg4IWBmmsNQ7d1dxk66Aqhj4BTkI4k_GaMZ5Gsb7RCOfTBARUSBhowfCei__JAi9jyROakpFNzt94Loq.jpg" width="45%" alt="Clinical Research"/>
   <img src="assets/healthcare-ai.png" width="45%" alt="Healthcare AI"/>
 </p>
 
