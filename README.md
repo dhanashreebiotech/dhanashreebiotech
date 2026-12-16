@@ -46,7 +46,7 @@ I enjoy exploring how scientific knowledge, biological data, and emerging techno
 ## 🔬 Areas of Interest
 
 <p align="center">
-  <img src="assets/molecular-biology.png" width="45%" alt="Molecular Biology"/>
+  <img src="asserts/mS8iacgQmiyDdiqRdl16tB68K_fWwK-HriEqDviaRK2zkFKOj_5IuCRZfP0kVQjQTT6PeTT2G-yvQH4uwuCNV331JDW7FXF957vmlK0ORERfkJvox-e14Ox1x95dfAP2w72Q82TMgmIkghY0GyAbx10sgTcvCAWr2cp44EWy5il6V9VpOZ3DY-GUt521rcrQ.jpg" width="45%" alt="Molecular Biology"/>
   <img src="assets/bioinformatics.png" width="45%" alt="Bioinformatics"/>
 </p>
 
