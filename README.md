@@ -79,7 +79,7 @@ I enjoy exploring how scientific knowledge, biological data, and emerging techno
   <img src="https://img.shields.io/badge/NCBI-BLAST-336699?style=flat-square"/>
   <img src="https://img.shields.io/badge/SWISS--MODEL-Protein%20Modeling-2E8B57?style=flat-square"/>
   <img src="https://img.shields.io/badge/AutoDock%20Vina-Molecular%20Docking-4682B4?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Bioinformatics-Sequence%20Analysis-6A5ACD?style=flat-square"/>
+  <img src="-a5hWsXtHSbas4-G6Jbr9cunW5aVzUEEfMi-P7ChsT1B5lBKbqKsWf76cFvudaWSaKH8BaLWefz01WYaIzVDHwpS55ASF8LtL6tOY55DdMCJhLVsf5PgKB8ntTIK2Nv35y8sIZdwLR2TFVRgacAXlo3AhG3upqMMPfVgTd4bF6FggqJgmVu-4qje_UzviIID.jpg"/>
 </p>
 
 ### Laboratory & Research Skills
